@@ -22,7 +22,57 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-}
-</style>
+}</style>
 </head>
-</html> 
+
+<body>
+
+<div class="contenedor">
+
+    <h1> SISTEMA INFECTADO </h1>
+
+    <p>Iniciando análisis del sistema...</p>
+
+    <p>Conectando con el servidor...</p>
+
+    <p>Descargando archivos imaginarios...</p>
+
+    <div class="barra">
+        <div class="progreso"></div>
+    </div>
+
+    <p id="porcentaje">0%</p>
+
+    <h2 id="resultado"></h2>
+
+    <button onclick="location.reload()">
+        salir
+    </button>
+
+</div>
+
+<script>
+let numero = 0;
+
+let intervalo = setInterval(() => {
+
+    numero += 2;
+
+    document.getElementById("porcentaje").textContent =
+        numero + "%";
+
+    if(numero >= 100) {
+
+        clearInterval(intervalo);
+
+        document.getElementById("resultado").textContent =
+            "el sistema a sido hackeado correctamente";
+
+    }
+
+}, 160);
+
+</script>
+
+</body>
+</html>
