@@ -1,12 +1,125 @@
+
 <!DOCTYPE html>
-<html lang = "es">
-	
-	<!--aqui empieza el archivo-->
-	<head>
-		<title>The maze</title>
-		<link rel="stylesheet" href="style.css">
-	</head>
-	<body>
-		<div class="background">
-		<h1>videogames</h1>
-	</body>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ERROR DEL SISTEMA</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: #00ff41;
+    font-family: monospace;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.contenedor {
+    width: 90%;
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 40px;
+    color: red;
+    text-shadow: 0 0 20px red;
+    margin-bottom: 30px;
+}
+
+p {
+    font-size: 18px;
+    margin: 15px;
+}
+
+.barra {
+    width: 100%;
+    height: 20px;
+    border: 2px solid #00ff41;
+    margin-top: 30px;
+}
+
+.progreso {
+    width: 0%;
+    height: 100%;
+    background: #00ff41;
+    animation: cargar 8s linear forwards;
+}
+
+@keyframes cargar {
+    to { width: 100%; }
+}
+
+button {
+    margin-top: 35px;
+    padding: 15px 30px;
+    background: #00ff41;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1> SISTEMA INFECTADO </h1>
+
+    <p>Iniciando análisis del sistema...</p>
+
+    <p>Conectando con el servidor...</p>
+
+    <p>Descargando archivos imaginarios...</p>
+    
+    <p>no apagar el monitor...</p>
+
+    <div class="barra">
+        <div class="progreso"></div>
+    </div>
+
+    <p id="porcentaje">0%</p>
+
+    <h2 id="resultado"></h2>
+
+    <button onclick="location.reload()">
+        salir
+    </button>
+
+</div>
+
+<script>
+let numero = 0;
+
+let intervalo = setInterval(() => {
+
+    numero += 2;
+
+    document.getElementById("porcentaje").textContent =
+        numero + "%";
+
+    if(numero >= 100) {
+
+        clearInterval(intervalo);
+
+        document.getElementById("resultado").textContent =
+            "el sistema a sido hackeado correctamente";
+
+    }
+
+}, 160);
+
+</script>
+
+</body>
+</html>
