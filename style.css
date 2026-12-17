@@ -2,8 +2,34 @@
 	margin: 0;
 	padding: 0;
 }
+
+.header{
+	width: 100%;
+	height: 10vh;
+	background-color: black;
+}
+.header img{
+	width: 15vh;
+	height: 10vh;
+	position: absolute;
+	left: 15px;
+	top: 5px;
+	object-fit: contain;
+}
 .background{
-	background-image: url('https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.mpkk3ZMuPTNBRDSTtHVdCgHaEK%3Fr%3D0%26pid%3DApi&f=1&ipt=74999f0e66501f6c69b32df95464f49a17a49638e0f3d76db7bdb2453fa5c11c&ipo=images');
-	background-size:100% 100vh;
+	background: 
+	linear-gradient(to left, transparent 0%, transparent 15%, black 65%, black 100%), 
+	url('https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.tapscape.com%2Fwp-content%2Fuploads%2F2013%2F02%2FXbox-720-controller.jpg&f=1&nofb=1&ipt=bc16b7d41f72df97f5c5dbcb209214aac2097c538667ac4cbd17bf94d5325d0c&ipo=images');
+	background-size: cover;
+	background-position: center;
 	min-height: 100vh;
 }
+
+.background h1{
+	color: white;
+	position: absolute;
+	top: 15vh;
+	left: 10vh;
+}
+
+
